@@ -9,12 +9,12 @@ subtitle: "An overview of all Programming on the Vlaai sessions"
 ### Workshop documentation and reproducibility \@ Maastricht Computing Days {.session-title}
 
 ::: session-meta
-|                 |                                                   |
-|-----------------|---------------------------------------------------|
-| 📅 **When**     | 29 October 2026, 10:00–13:00                      |
-| 📍 **Where**    | Maastricht University — location TBC              |
-| 👥 **For whom** | Researchers and students of Maastricht University |
-| 🎯 **Level**    | [Level 0 – Level 2](about.qmd#the-levels)         |
+|                 |                                                           |
+|-----------------|-----------------------------------------------------------|
+| 📅 **When**     | 29 October 2026, 10:00–13:00                              |
+| 📍 **Where**    | Tapijn Kazerne 11, 6211ME Maastricht, room I1.013 (A & B) |
+| 👥 **For whom** | Researchers and students of Maastricht University         |
+| 🎯 **Level**    | [Level 0 – Level 2](about.qmd#the-levels)                 |
 :::
 
 **Speakers:** Melisse Houbrechts and Alisa Huber — University Library, Maastricht University.
