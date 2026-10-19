@@ -1,0 +1,46 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: 'Website Programming on the Vlaai '
+message: >-
+  If you use or refer to this website, please cite it using
+  the metadata below.
+type: software
+authors:
+  - given-names: Alisa
+    family-names: 'Huber '
+    email: alisa.huber@maastrichtuniversity.nl
+    orcid: 'https://orcid.org/0009-0009-4067-5831'
+    affiliation: 'Maastricht University '
+  - given-names: Melisse
+    family-names: Houbrechts
+    email: melisse.houbrechts@maastrichtuniversity.nl
+    affiliation: 'Maastricht University '
+    orcid: 'https://orcid.org/0000-0001-6128-7154'
+  - given-names: Pedro V
+    family-names: Hernandez Serrano
+    email: pedrohserrano@me.com
+    orcid: 'https://orcid.org/0000-0002-4646-4666'
+    affiliation: 'Maastricht University '
+repository-code: >-
+  https://github.com/MaastrichtU-Library/programming-on-the-vlaai
+url: >-
+  https://maastrichtu-library.github.io/programming-on-the-vlaai/
+abstract: >-
+  Programming on the VLAAI is the Programming CAFÉ of
+  Maastricht University Library. The repository contains the
+  source code and content for a static website built with
+  Quarto that provides information on training sessions,
+  learning resources, and community activities related to
+  scientific programming.
+keywords:
+  - 'Programming CAFÉ '
+  - 'research software '
+  - 'programming '
+  - 'coding '
+  - Maastricht University
+  - 'Quarto '
+  - community building
+  - CAFÉ method
+license: MIT
