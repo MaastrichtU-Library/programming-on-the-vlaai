@@ -42,7 +42,7 @@ Sessions are labeled by [skill level](about.qmd#the-levels) — see the About pa
 ::: section-card
 | Session | Speaker | Date | Location | Level |
 |---------------|---------------|---------------|---------------|---------------|
-| [R for Qualitative data](https://maastrichtu-library.github.io/programming-on-the-vlaai/sessions.html#r-for-qualitative-data-for-total-newbies) | Szilvia Zörgő | 24 November, 15:00 | TBC | Level 0 - Level 2 |
+| [R for Qualitative data](https://maastrichtu-library.github.io/programming-on-the-vlaai/sessions.html#r-for-qualitative-data-for-total-newbies) | Szilvia Zörgő | 24 November, 15:00 | Tapijn building – room I1.008 (A & B) | Level 0 - Level 2 |
 :::
 
 ## Contact us
