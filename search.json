@@ -4,21 +4,21 @@
     "href": "sessions.html",
     "title": "Sessions",
     "section": "",
-    "text": "📅 When\n24 November 2026, 15:00–17:00\n\n\n📍 Where\nTapijn Kazerne 11, 6211ME Maastricht, room 1.008A & B\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeaker: Dr. Szilvia Zörgő — Departement Metamedica, Faculty of Health, Medicine and Life Sciences, Maastricht University.\nDuring this workshop, we will explore the fundamentals of working with textual data using the programming language R. We will explore use cases and do some digital experimentation ourselves, focused on topics such as qualitative coding and data segmentation, visualization, and analytical innovation. The workshop is designed for researchers who generally perform qualitative coding (by hand or with software) when working with their data, and would want to explore answers to the question: What is R and why would it be useful in my work?\nRegister"
+    "text": "We will be back in from 2027 onwards with more sessions. Follow our website to stay tuned!"
   },
   {
     "objectID": "sessions.html#upcoming-sessions",
     "href": "sessions.html#upcoming-sessions",
     "title": "Sessions",
     "section": "",
-    "text": "📅 When\n24 November 2026, 15:00–17:00\n\n\n📍 Where\nTapijn Kazerne 11, 6211ME Maastricht, room 1.008A & B\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeaker: Dr. Szilvia Zörgő — Departement Metamedica, Faculty of Health, Medicine and Life Sciences, Maastricht University.\nDuring this workshop, we will explore the fundamentals of working with textual data using the programming language R. We will explore use cases and do some digital experimentation ourselves, focused on topics such as qualitative coding and data segmentation, visualization, and analytical innovation. The workshop is designed for researchers who generally perform qualitative coding (by hand or with software) when working with their data, and would want to explore answers to the question: What is R and why would it be useful in my work?\nRegister"
+    "text": "We will be back in from 2027 onwards with more sessions. Follow our website to stay tuned!"
   },
   {
     "objectID": "sessions.html#past-sessions",
     "href": "sessions.html#past-sessions",
     "title": "Sessions",
     "section": "Past sessions",
-    "text": "Past sessions\n\nWorkshop documentation and reproducibility @ Maastricht Computing Days\n\n\n\n\n📅 When\n29 October 2026, 10:00–13:00\n\n\n📍 Where\nTapijn Kazerne 11, 6211ME Maastricht, room I1.013A & B\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeakers: Melisse Houbrechts and Alisa Huber — University Library, Maastricht University.\nThis session will feature an interactive workshop on code documentation and reproducibility, led by the research software stewards of the University Library. The workshop will explore common challenges in documenting code, good practices, and tools that can help make your code easier to understand, use, and reproduce.\n\n\nIntroduction to R\n\n\n\n\n📅 When\n29 September 2026, 15:00–17:00\n\n\n📍 Where\nFSE, Paul-Henri Spaaklaan 1, Room C1.005.\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeaker: Prof. Dr. Wolfgang Viechtbauer — Associate Professor of Methodology and Statistics, Department of Psychiatry, Faculty of Health, Medicine and Life Sciences, Maastricht University.\nR is one of the most widely used programming languages and open-source environments for statistical computing and data visualisation. It is applied across a broad range of research fields including the social sciences, economics, psychology, epidemiology, and bioinformatics.\nMaterial:\n- https://github.com/wviechtb/workshop_2026_intro_to_r\n- https://zenodo.org/records/23191573"
+    "text": "Past sessions\n\nR for qualitative data – For total newbies\n\n\n\n\n📅 When\n24 November 2026, 15:00–17:00\n\n\n📍 Where\nTapijn Kazerne 11, 6211ME Maastricht, room 1.008A & B\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeaker: Dr. Szilvia Zörgő — Departement Metamedica, Faculty of Health, Medicine and Life Sciences, Maastricht University.\nDuring this workshop, we will explore the fundamentals of working with textual data using the programming language R. We will explore use cases and do some digital experimentation ourselves, focused on topics such as qualitative coding and data segmentation, visualization, and analytical innovation. The workshop is designed for researchers who generally perform qualitative coding (by hand or with software) when working with their data, and would want to explore answers to the question: What is R and why would it be useful in my work?\nMaterial: - https://r4qual-83a804.maastrichtuniversity.io/ - https://doi.org/10.5281/zenodo.24943986\n\n\nWorkshop documentation and reproducibility @ Maastricht Computing Days\n\n\n\n\n📅 When\n29 October 2026, 10:00–13:00\n\n\n📍 Where\nTapijn Kazerne 11, 6211ME Maastricht, room I1.013A & B\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeakers: Melisse Houbrechts and Alisa Huber — University Library, Maastricht University.\nThis session will feature an interactive workshop on code documentation and reproducibility, led by the research software stewards of the University Library. The workshop will explore common challenges in documenting code, good practices, and tools that can help make your code easier to understand, use, and reproduce.\nMaterial: - https://doi.org/10.5281/zenodo.23765550\n\n\nIntroduction to R\n\n\n\n\n📅 When\n29 September 2026, 15:00–17:00\n\n\n📍 Where\nFSE, Paul-Henri Spaaklaan 1, Room C1.005.\n\n\n👥 For whom\nResearchers and students of Maastricht University\n\n\n🎯 Level\nLevel 0 – Level 2\n\n\n\n\nSpeaker: Prof. Dr. Wolfgang Viechtbauer — Associate Professor of Methodology and Statistics, Department of Psychiatry, Faculty of Health, Medicine and Life Sciences, Maastricht University.\nR is one of the most widely used programming languages and open-source environments for statistical computing and data visualisation. It is applied across a broad range of research fields including the social sciences, economics, psychology, epidemiology, and bioinformatics.\nMaterial:\n- https://github.com/wviechtb/workshop_2026_intro_to_r\n- https://zenodo.org/records/23191573"
   },
   {
     "objectID": "course.html",
@@ -109,7 +109,7 @@
     "href": "index.html",
     "title": "Programming on the VLAAI",
     "section": "",
-    "text": "Registration for “R for qualitative data – For total newbies” is now open!\n\nRegister Now"
+    "text": "We will be back in 2027 with more sessions.\n\nhttps://library.maastrichtuniversity.nl/research/rdm/programming-on-the-vlaai/ \" target=\"_blank\"&gt;Stay tuned"
   },
   {
     "objectID": "index.html#what-to-expect",
@@ -130,7 +130,7 @@
     "href": "index.html#upcoming-sessions",
     "title": "Programming on the VLAAI",
     "section": "Upcoming sessions",
-    "text": "Upcoming sessions\nSessions are labeled by skill level — see the About page for details.\n\n\n\n\nSession\nSpeaker\nDate\nLocation\nLevel\n\n\n\n\nR for Qualitative data\nSzilvia Zörgő\n24 November, 15:00\nTapijn building – room I1.008 (A & B)\nLevel 0 - Level 2"
+    "text": "Upcoming sessions\nSessions are labeled by skill level — see the About page for details. We will be back in 2027 with new sessions. New sessions will be posted soon!\n\n\n\n\nSession\nSpeaker\nDate\nLocation\nLevel"
   },
   {
     "objectID": "index.html#contact-us",
